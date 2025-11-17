@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="weather-app">
+            <h1>Weather App</h1>
+
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter city name..." class="search-input">
+                <button id="searchBtn" class="search-btn">Search</button>
+            </div>
+
+            <div class="api-key-section">
+                <input type="password" id="apiKeyInput" placeholder="Enter your API Ninjas API Key" class="api-key-input">
+                <button id="saveApiKeyBtn" class="save-key-btn">Save Key</button>
+                <p class="api-info">Get your free API key from <a href="https://api-ninjas.com" target="_blank">api-ninjas.com</a></p>
+            </div>
+
+            <div id="loading" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading weather data...</p>
+            </div>
+
+            <div id="error" class="error" style="display: none;"></div>
+
+            <div id="weatherData" class="weather-data" style="display: none;">
+                <div class="location">
+                    <h2 id="cityName">-</h2>
+                </div>
+
+                <div class="main-weather">
+                    <div class="temperature">
+                        <div class="temp-value" id="temp">-</div>
+                        <div class="temp-unit">°C</div>
+                    </div>
+                    <div class="feels-like">
+                        Feels like <span id="feelsLike">-</span>°C
+                    </div>
+                </div>
+
+                <div class="temp-range">
+                    <div class="temp-item">
+                        <span class="label">Min</span>
+                        <span class="value" id="minTemp">-</span>°C
+                    </div>
+                    <div class="temp-item">
+                        <span class="label">Max</span>
+                        <span class="value" id="maxTemp">-</span>°C
+                    </div>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <div class="detail-label">Humidity</div>
+                        <div class="detail-value" id="humidity">-</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Wind Speed</div>
+                        <div class="detail-value" id="windSpeed">-</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Wind Direction</div>
+                        <div class="detail-value" id="windDegrees">-</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Cloud Coverage</div>
+                        <div class="detail-value" id="cloudPct">-</div>
+                    </div>
+                </div>
+
+                <div class="sun-times">
+                    <div class="sun-item">
+                        <span class="sun-label">🌅 Sunrise</span>
+                        <span class="sun-value" id="sunrise">-</span>
+                    </div>
+                    <div class="sun-item">
+                        <span class="sun-label">🌇 Sunset</span>
+                        <span class="sun-value" id="sunset">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
